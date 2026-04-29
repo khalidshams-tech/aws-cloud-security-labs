@@ -1,86 +1,59 @@
 # AWS Cloud Security Labs
 
-Portfolio documentation for AWS cloud security practice, focused on IAM, VPC, EC2, SSH access, security groups, and network security fundamentals.
+Professional AWS lab portfolio for cloud computing, cybersecurity, and IT support practice.
 
-## Project Description
+## Overview
 
-This repository documents hands-on AWS learning connected to my cybersecurity studies at North Seattle College and AWS Academy lab practice. The goal is to show practical cloud knowledge in a safe, professional way without exposing private AWS account IDs, keys, IP addresses, or school lab credentials.
+This repository documents hands-on AWS learning connected to cybersecurity studies, AWS Academy labs, Linux/networking practice, and cloud security fundamentals. The projects are organized so they can be shared safely with employers and on LinkedIn.
 
-## Technologies and Topics
+The goal is to show what I practiced, what AWS services I used, how I thought about security, and what I learned. Sensitive information such as AWS account IDs, public IP addresses, access keys, usernames, and secret values must not be published.
 
-- AWS Identity and Access Management (IAM)
-- Amazon VPC
-- Amazon EC2
-- Security groups
-- SSH access
-- Network security basics
-- Cloud documentation
-- Git and GitHub
+## AWS Projects
 
-## Lab Sections
-
-| Lab | Focus |
+| Project | Focus |
 | --- | --- |
-| IAM Basics | Users, groups, roles, least privilege, MFA awareness |
-| VPC Network Design | VPCs, subnets, route tables, internet gateways |
-| EC2 Secure Access | Instance launch, SSH keys, secure inbound rules |
-| Security Groups | Firewall-style access control and least privilege |
-| Network Security | Public/private access, ports, troubleshooting, risk reduction |
+| [IAM Lab](aws-projects/iam-lab/README.md) | IAM users, groups, permissions, and least privilege |
+| [VPC Lab](aws-projects/vpc-lab/README.md) | VPC design, subnets, route tables, and network segmentation |
+| [EC2 Web Server](aws-projects/ec2-web-server/README.md) | EC2 instances, SSH access, bastion host concepts, and security groups |
+| [S3 Static Website](aws-projects/s3-static-website/README.md) | S3 buckets, object storage, static website hosting concepts, and access control |
+| [CloudWatch Monitoring](aws-projects/cloudwatch-monitoring/README.md) | Monitoring, dashboards, failed login review, and security event visibility |
 
 ## Repository Structure
 
 ```text
 aws-cloud-security-labs/
 +-- README.md
-+-- labs/
-|   +-- 01-iam-basics.md
-|   +-- 02-vpc-network-design.md
-|   +-- 03-ec2-secure-access.md
-|   +-- 04-security-groups.md
-|   +-- 05-network-security-checklist.md
-+-- screenshots/
-|   +-- README.md
++-- aws-projects/
+|   +-- iam-lab/
+|   +-- vpc-lab/
+|   +-- ec2-web-server/
+|   +-- s3-static-website/
+|   +-- cloudwatch-monitoring/
 +-- templates/
     +-- lab-report-template.md
 ```
 
-## Screenshots
+## Security Rules for This Repository
 
-Screenshots will be added after removing or blurring sensitive information.
+- Do not upload AWS account IDs
+- Do not upload access keys, secret keys, `.pem` files, or credentials
+- Do not expose live public IP addresses
+- Blur or crop usernames, account numbers, instance IDs, and endpoints
+- Use screenshots only after checking for sensitive information
+- Keep documentation professional and clear
 
-Safe screenshots may show:
+## Skills Demonstrated
 
-- AWS service dashboards without account ID
-- IAM policy examples without private usernames
-- VPC diagrams without public IP addresses
-- EC2 instance state without sensitive details
-- Security group rules using sample or blurred IP values
-
-Do not upload:
-
-- AWS account IDs
-- Access keys or secret keys
-- Private key files
-- Public IP addresses connected to active systems
-- School lab credentials
-- Personal information
-
-## What I Learned
-
-- Cloud security starts with identity, access control, and least privilege
-- VPC design affects how systems communicate and how risk is controlled
-- EC2 instances should not expose unnecessary ports
-- Security groups should be specific, documented, and reviewed
-- Screenshots and lab notes must be cleaned before public sharing
-
-## Future Improvements
-
-- Add cleaned AWS Academy lab screenshots
-- Add simple architecture diagrams
-- Add before/after security group examples
-- Add troubleshooting notes for SSH and connectivity issues
-- Add a final cloud security checklist
+- AWS IAM
+- AWS VPC
+- Amazon EC2
+- Amazon S3
+- CloudWatch monitoring concepts
+- Security groups and network access control
+- SSH troubleshooting
+- Cloud security documentation
+- GitHub portfolio organization
 
 ## Status
 
-Active portfolio repository. Screenshots and lab evidence will be added after review and redaction.
+Active portfolio repository. Screenshots are added only after redaction.
