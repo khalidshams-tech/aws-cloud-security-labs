@@ -1,0 +1,18 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets and keys
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.csv
+config.json
+
+# Generated files
+*.log
+tmp/
+output/
