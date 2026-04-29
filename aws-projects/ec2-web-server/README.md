@@ -43,16 +43,12 @@ Private or internal web server
 
 ## Screenshots
 
-Add screenshot here: EC2 instances page.
+Sanitized EC2 screenshots:
 
 ```markdown
 ![EC2 instances](screenshots/ec2-instances.png)
-```
-
-Add screenshot here: EC2 dashboard.
-
-```markdown
-![EC2 dashboard](screenshots/ec2-dashboard.png)
+![EC2 dashboard user 1](screenshots/ec2-dashboard-user1.png)
+![EC2 dashboard user 2](screenshots/ec2-dashboard-user2.png)
 ```
 
 ## Step-by-Step Process

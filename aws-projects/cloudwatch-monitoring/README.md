@@ -43,7 +43,7 @@ Security review and investigation
 
 ## Screenshots
 
-Add screenshot here: security monitoring dashboard.
+Sanitized monitoring screenshot:
 
 ```markdown
 ![Security monitoring dashboard](screenshots/security-monitoring-dashboard.png)

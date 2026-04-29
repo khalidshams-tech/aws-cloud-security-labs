@@ -41,7 +41,7 @@ IAM
 
 ## Screenshots
 
-Add screenshot here: IAM user groups page.
+Sanitized IAM screenshot:
 
 ```markdown
 ![IAM user groups](screenshots/iam-user-groups.png)

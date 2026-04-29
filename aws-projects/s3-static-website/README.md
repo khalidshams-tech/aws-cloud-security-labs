@@ -39,7 +39,7 @@ S3 bucket objects
 
 ## Screenshots
 
-Add screenshot here: S3 bucket objects page.
+Sanitized S3 screenshot:
 
 ```markdown
 ![S3 bucket objects](screenshots/s3-bucket-objects.png)

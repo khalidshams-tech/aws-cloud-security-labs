@@ -45,10 +45,12 @@ VPC
 
 ## Screenshots
 
-Add screenshot here: VPC architecture diagram.
+Sanitized architecture screenshots:
 
 ```markdown
-![VPC architecture](screenshots/vpc-architecture.png)
+![VPC with EC2 and RDS architecture](screenshots/vpc-ec2-rds-architecture.png)
+![Application Load Balancer and Auto Scaling architecture](screenshots/alb-auto-scaling-architecture.png)
+![RDS connectivity and security summary](screenshots/rds-connectivity-security.png)
 ```
 
 ## Step-by-Step Process
